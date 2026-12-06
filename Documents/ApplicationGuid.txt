@@ -1,0 +1,25 @@
+XYZ Application — Test Details
+
+Purpose: A sample task management application used for testing.
+Application ID: XYZ-TEST-001
+Version: 1.0.0
+Status: Prototype
+Supported platforms: Web and mobile
+
+Key features:
+- Create and organize tasks
+- Assign tasks to team members
+- Track task status and due dates
+- View a basic project summary
+
+Test environment: Demo data only; no real customer information is used.
+Support contact: support@example.test
+
+Password reset steps (test workflow):
+1. Open the sign-in page and select “Forgot password?”.
+2. Enter the test account email address.
+3. Submit the request and check the demo inbox for a reset link.
+4. Open the link before it expires.
+5. Enter a new password and confirm it.
+6. Submit the form and look for a success message.
+7. Sign in with the new password to confirm the reset worked.
